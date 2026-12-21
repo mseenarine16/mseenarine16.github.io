@@ -1,0 +1,91 @@
+body {
+  margin: 0 auto;
+  max-width: 680px;
+  padding: 48px 20px 80px;
+  color: #121212;
+  background-color: #f6f4ef; /* Warm editorial beige */
+  font-family: "Georgia", serif;
+  font-size: 20px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+  font-family: - "Helvetica Neue", Arial, sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: #121212;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+/* Byline (first <p> tag) */
+p:first-of-type {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #595959;
+  padding-bottom: 24px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* All story paragraphs */
+p {
+  font-family: "Georgia", serif;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #121212;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+
+.dateline {
+  font-family:  "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #121212;
+
+
+iframe {
+ .map-container {
+  max-width: 520px; 
+  margin: 36px auto; 
+  padding: 16px 0;
+  border-top: 1px solid #e0dcd3;
+  border-bottom: 1px solid #e0dcd3;
+}
+
+/* Remove extra spacing on the iframe inside the wrapper */
+.map-container iframe {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+}
+
+/* Mobile scaling */
+@media screen and (max-width: 600px) {
+  body {
+    font-size: 18px;
+    padding: 24px 16px 60px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  p {
+    font-size: 18px;
+    line-height: 1.55;
+  }
+
+  }
+}
